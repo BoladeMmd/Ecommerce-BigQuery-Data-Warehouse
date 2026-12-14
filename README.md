@@ -104,16 +104,16 @@ Les indicateurs suivis comprennent notamment :
 - Taux de livraison à temps.
 - Satisfaction des clients.
 
-*Les captures d'écran du tableau de bord seront ajoutées dans ce dépôt.*
+*Les captures d'écran du tableau de bord sont ajoutées dans le dossier dashbord/captures du dépot.*
 
-## 8. Contraintes du projet
 
-Le projet a été conçu pour fonctionner avec BigQuery Sandbox et les quotas gratuits disponibles, sans recours à des services de traitement payants.
 
-Les traitements sont réalisés directement en SQL dans BigQuery, sans utilisation de PySpark ni de Google Colab.
-
-## 9. Auteur
+## 8. Auteur
 
 Projet réalisé dans le cadre de la mise en pratique des compétences en Data Engineering, modélisation décisionnelle, SQL et Business Intelligence.
+
+**Boladé MAMADOU , Data engineer & IA**
+
+**Mail: bolademamadou7@gmail.com**
 
 **E-Commerce BigQuery Data Warehouse – Data Engineering & Analytics Portfolio Project.**
